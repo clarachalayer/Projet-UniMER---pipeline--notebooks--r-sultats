@@ -1,0 +1,10 @@
+torch>=2.3
+transformers>=4.50
+peft>=0.11
+accelerate
+datasets
+scikit-learn
+pandas
+numpy
+matplotlib
+huggingface_hub

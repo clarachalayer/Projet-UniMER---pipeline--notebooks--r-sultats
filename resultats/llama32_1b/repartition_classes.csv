@@ -1,0 +1,10 @@
+,MELD train complet,MELD train complet,sous-ensemble train,sous-ensemble train,sous-ensemble test,sous-ensemble test
+,effectif,%,effectif,%,effectif,%
+Emotion,,,,,,
+neutral,4710,47.2,385,48.1,97,48.5
+joy,1743,17.4,137,17.1,24,12.0
+surprise,1205,12.1,90,11.2,24,12.0
+anger,1109,11.1,97,12.1,31,15.5
+sadness,683,6.8,52,6.5,20,10.0
+disgust,271,2.7,21,2.6,2,1.0
+fear,268,2.7,18,2.2,2,1.0

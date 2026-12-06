@@ -1,0 +1,7 @@
+{
+ "modele": "Qwen/Qwen2.5-0.5B-Instruct",
+ "distance_moyenne_entre_tetes": 0.059,
+ "part_meme_token_prefere": 0.39,
+ "entropie_relative_moyenne": 0.946,
+ "note": "reconstruit à partir des sorties affichées du notebook (session Colab perdue)"
+}

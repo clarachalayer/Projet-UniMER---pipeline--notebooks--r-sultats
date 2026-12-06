@@ -1,0 +1,3 @@
+méthode,macro_F1_validation,exactitude,F1_pondere,macro_F1,exactitude (test complet),F1_pondere (test complet),macro_F1 (test complet),F1 neutral (test complet),F1 joy (test complet),F1 surprise (test complet),F1 anger (test complet),F1 sadness (test complet),F1 disgust (test complet),F1 fear (test complet),part prédite fear+disgust (test complet)
+rien,32.1 ± 0.6,61.7 ± 2.5,57.9 ± 1.8,34.7 ± 1.8,59.2 ± 1.4,55.6 ± 1.1,34.2 ± 0.4,74.1 ± 1.4,51.9 ± 1.1,44.2 ± 2.1,36.6 ± 3.4,27.6 ± 2.4,5.2 ± 5.1,0.0 ± 0.0,0.5 ± 0.6
+paraphrases,32.5 ± 1.2,60.2 ± 2.6,56.0 ± 1.6,32.4 ± 1.6,57.9 ± 1.7,53.8 ± 1.2,32.7 ± 0.8,73.3 ± 0.7,47.8 ± 3.3,39.8 ± 4.5,34.0 ± 2.8,26.7 ± 1.7,6.6 ± 4.4,1.0 ± 1.7,0.6 ± 0.4

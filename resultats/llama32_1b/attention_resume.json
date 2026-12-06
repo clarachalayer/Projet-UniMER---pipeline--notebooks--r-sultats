@@ -1,0 +1,10 @@
+{
+  "modele": "meta-llama/Llama-3.2-1B-Instruct",
+  "distance_moyenne_tetes": 0.04013841226696968,
+  "part_meme_token_prefere": 0.755,
+  "entropie_relative": 0.9480712004133435,
+  "meilleure_execution": {
+    "variante": "single",
+    "graine": 123
+  }
+}

@@ -1,0 +1,8 @@
+,effectif n_k,n effectif = (1-β^n)/(1-β),poids (normalisé),inverse fréquence (normalisé)
+neutral,385,377.7,0.12,0.118
+joy,137,136.1,0.334,0.332
+surprise,90,89.6,0.507,0.506
+anger,97,96.5,0.471,0.469
+sadness,52,51.9,0.876,0.876
+disgust,21,21.0,2.166,2.168
+fear,18,18.0,2.526,2.53

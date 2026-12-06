@@ -1,0 +1,4 @@
+variante,macro_F1_validation,exactitude,F1_pondere,macro_F1,exactitude (test complet),F1_pondere (test complet),macro_F1 (test complet)
+prototype,34.5 ± 1.1,54.5 ± 1.5,52.7 ± 1.3,30.8 ± 2.0,53.5 ± 3.0,51.7 ± 2.0,31.6 ± 0.6
+single,34.5 ± 2.5,50.3 ± 1.0,51.3 ± 1.4,32.8 ± 1.3,48.4 ± 2.1,48.8 ± 2.3,31.5 ± 2.1
+"référence étape 3 (gelé + rég. logistique, test de 200, 1 exécution)",,46.5,44.7,24.6,,,

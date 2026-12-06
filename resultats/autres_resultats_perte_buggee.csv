@@ -1,0 +1,11 @@
+experience,modele,dataset,variante,n_train,accuracy,macro_f1,remarque
+reference,Gemma-3-270M-it,meld,logreg_frozen,800,0.384,0.213,sans LoRA (pas concerne par le bug)
+Q1_bug,Gemma-3-270M-it,meld,lora_prototype,800,0.235,0.190,perte buggee 3 epoques
+Q2Q3_bug,Gemma-3-270M-it,m3ed,logreg_frozen,800,0.319,0.187,sans LoRA
+Q2Q3_bug,Gemma-3-270M-it,m3ed,lora_prototype,800,0.088,0.113,perte buggee
+diagnostic,Gemma-3-270M-it,meld,lora_prototype,4000,0.540,0.407,graine 0 - plus de donnees
+diagnostic,Gemma-3-270M-it,m3ed,lora_prototype,4000,0.220,0.239,graine 0
+multilingue,Gemma-3-270M-it,meld,mix_400+400,800,0.166,0.121,perte buggee
+multilingue,Gemma-3-270M-it,m3ed,mix_400+400,800,0.157,0.123,perte buggee
+Q4_genre,Gemma-3-270M-it,m3ed,meme_groupe_vs_tous,800,,,ecart -0.011 Wilcoxon p=0.438
+Q4_age,Gemma-3-270M-it,m3ed,meme_groupe_vs_tous,800,,,ecart +0.018 Wilcoxon p=0.092

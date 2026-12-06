@@ -1,0 +1,13 @@
+modele,methode,exactitude,exactitude_std,macro_F1,macro_F1_std,F1_pondere,F1_pondere_std,F1_neutral,F1_joy,F1_surprise,F1_anger,F1_sadness,F1_disgust,F1_fear
+Gemma-3-270M-it,rien,55.4,0.5,32.0,0.7,53.5,0.6,72.3,50.7,37.9,39.3,18.5,5.3,0.0
+Gemma-3-270M-it,poids,46.0,4.9,28.6,0.9,46.2,3.1,62.5,43.1,31.0,31.8,21.3,5.9,4.8
+Gemma-3-270M-it,paraphrases,52.4,2.7,29.6,0.7,49.5,1.2,70.0,44.1,31.5,26.5,22.1,9.6,3.2
+Gemma-3-270M-it,tete_unique,40.7,5.3,28.2,1.8,42.2,4.3,,,,,,,
+Qwen2.5-0.5B-Instruct,rien,57.1,0.3,33.0,0.2,54.2,0.7,72.9,49.9,47.6,35.7,18.4,6.7,0.0
+Qwen2.5-0.5B-Instruct,poids,53.5,3.0,31.6,0.6,51.7,2.0,,,,,,,
+Qwen2.5-0.5B-Instruct,paraphrases,55.2,1.7,30.8,2.4,52.0,2.1,71.4,48.1,40.2,33.4,15.9,5.5,1.1
+Qwen2.5-0.5B-Instruct,tete_unique,48.4,2.1,31.5,2.1,48.8,2.3,,,,,,,
+Llama-3.2-1B-Instruct,rien,59.2,1.4,34.2,0.4,55.6,1.1,74.1,51.9,44.2,36.6,27.6,5.2,0.0
+Llama-3.2-1B-Instruct,poids,55.5,0.7,31.2,0.9,51.9,1.2,,,,,,,
+Llama-3.2-1B-Instruct,paraphrases,57.9,1.7,32.7,0.8,53.8,1.2,73.3,47.8,39.8,34.0,26.7,6.6,1.0
+Llama-3.2-1B-Instruct,tete_unique,55.4,0.8,33.6,1.3,53.4,1.1,,,,,,,

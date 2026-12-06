@@ -1,0 +1,5 @@
+variante,macro_F1_validation,exactitude,F1_pondere,macro_F1,exactitude (test complet),F1_pondere (test complet),macro_F1 (test complet)
+prototype,25.6 ± 1.6,50.8 ± 9.2,50.9 ± 7.0,33.7 ± 8.7,46.0 ± 4.9,46.2 ± 3.1,28.6 ± 0.9
+single,25.3 ± 1.8,43.8 ± 8.0,45.3 ± 6.8,31.6 ± 7.9,40.7 ± 5.3,42.2 ± 4.3,28.2 ± 1.8
+référence étape 3 (1 seule exécution),,38.5,37.8,22.3,,,
+"article, MELD complet (5 graines)",,70.7 ± 0.4,70.3 ± 0.5,57.3 ± 1.3,,,

@@ -1,0 +1,7 @@
+modele,variante,graine,macro_F1_validation,exactitude,F1_pondere,macro_F1,exactitude (test complet),F1_pondere (test complet),macro_F1 (test complet)
+Qwen/Qwen2.5-0.5B-Instruct,prototype,42,0.354,0.545,0.535,0.33,0.508,0.5,0.31
+Qwen/Qwen2.5-0.5B-Instruct,prototype,123,0.333,0.56,0.534,0.303,0.567,0.539,0.322
+Qwen/Qwen2.5-0.5B-Instruct,prototype,456,0.347,0.53,0.512,0.292,0.531,0.511,0.317
+Qwen/Qwen2.5-0.5B-Instruct,single,42,0.374,0.515,0.529,0.334,0.476,0.483,0.307
+Qwen/Qwen2.5-0.5B-Instruct,single,123,0.329,0.495,0.502,0.313,0.469,0.468,0.299
+Qwen/Qwen2.5-0.5B-Instruct,single,456,0.333,0.5,0.509,0.338,0.508,0.514,0.338

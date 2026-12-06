@@ -1,0 +1,10 @@
+{
+  "modele": "google/gemma-3-270m-it",
+  "distance_moyenne_tetes": 0.061341989785432816,
+  "part_meme_token_prefere": 0.665,
+  "entropie_relative": 0.9496907190572518,
+  "meilleure_execution": {
+    "variante": "prototype",
+    "graine": 456
+  }
+}
